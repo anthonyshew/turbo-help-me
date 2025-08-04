@@ -1,8 +1,17 @@
 {
   "$schema": "https://turborepo.com/schema.json",
+  "ui": "tui",
   "tasks": {
-    "dev": {
-      "dependsOn": ["dev:frontend", "dev:mastra"],
+    "dev:frontend": {
+      "cache": false,
+      "persistent": true
+    },
+    "dev:mastra": {
+      "cache": false,
+      "persistent": true
+    },
+    "dev-alt": {
+      "with": ["dev:frontend", "dev:mastra"],
       "cache": false,
       "persistent": true
     }

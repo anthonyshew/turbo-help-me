@@ -5,7 +5,8 @@
   "packageManager": "bun@1.2.3",
   "scripts": {
     "build": "react-router build",
-    "dev": "react-router dev",
+    "dev": "turbo run dev:mastra dev:frontend",
+    "dev:alt": "turbo run dev-alt",
     "start": "react-router-serve ./build/server/index.js",
     "typecheck": "react-router typegen && tsc",
     "dev:mastra": "mastra dev --dir mastra",
